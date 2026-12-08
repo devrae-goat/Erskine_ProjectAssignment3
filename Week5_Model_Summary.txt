@@ -1,0 +1,20 @@
+
+Call:
+lm(formula = Dairy_Farms ~ Year + All_Farms, data = train_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-67.457 -22.043  -1.407  16.899 130.071 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 6474.84667 2012.08215   3.218  0.00252 ** 
+Year          -3.22223    0.99759  -3.230  0.00244 ** 
+All_Farms      0.16769    0.02604   6.440 1.03e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 37.08 on 41 degrees of freedom
+Multiple R-squared:  0.5866,	Adjusted R-squared:  0.5665 
+F-statistic: 29.09 on 2 and 41 DF,  p-value: 1.365e-08
+
